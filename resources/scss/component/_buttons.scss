@@ -1,0 +1,52 @@
+@use "../abstract/variables" as *;
+
+.blog-btn-accent {
+    background-color: $accent;
+    color: $bg-primary;
+    border-radius: $radius-sm;
+    padding: 10px 20px;
+    transition-duration: $transition-normal;
+
+    &:hover {
+        background-color: $accent-hover;
+        color: $bg-primary;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px rgba($accent, 0.3);
+    }
+}
+
+.blog-btn-outline {
+    color: $accent;
+    border: 1px solid $accent;
+    transition-duration: $transition-normal;
+
+    &:hover {
+        background-color: rgba($accent, 0.1);
+        color: $accent-hover;
+        border-color: $accent-hover;
+    }
+}
+
+.blog-btn-danger-outline {
+    color: $danger;
+    border: 1px solid $danger;
+    transition-duration: $transition-normal;
+
+    &:hover {
+        background-color: rgba($danger, 0.1);
+        color: $danger-hover;
+        border-color: $danger-hover;
+    }
+}
+
+.blog-btn-restore {
+    color: #5b9bd5;
+    border: 1px solid #5b9bd5;
+    transition-duration: $transition-normal;
+
+    &:hover {
+        background-color: rgba(#5b9bd5, 0.1);
+        color: lighten(#5b9bd5, 10%);
+        border-color: lighten(#5b9bd5, 10%);
+    }
+}

@@ -1,0 +1,84 @@
+@use 'bootstrap/scss/bootstrap';
+@use 'abstract/variables' as *;
+
+@use 'component/navbar';
+@use 'component/post';
+@use 'component/form';
+@use 'component/buttons';
+
+body {
+  background-color: $bg-primary;
+  color: $text-primary;
+  min-height: 100vh;
+}
+
+.form-title-page {
+  color: $accent;
+}
+
+.form-control {
+  background-color: $bg-primary;
+  border: 1px solid $border-color;
+  color: $text-primary;
+
+  &:focus {
+    background-color: $bg-primary;
+    color: $text-primary;
+    border-color: $accent;
+    box-shadow: 0 0 0 3px rgba($accent, 0.15);
+  }
+
+  &::placeholder {
+    color: $text-muted;
+  }
+}
+
+.form-label {
+  color: $text-heading;
+}
+
+.page-link {
+  background-color: $bg-secondary;
+  border-color: $border-color;
+  color: $text-primary;
+  transition-duration: $transition-fast;
+
+  &:hover {
+    background-color: $bg-hover;
+    color: $accent;
+    border-color: $accent;
+  }
+}
+
+.page-item.active .page-link {
+  background-color: $accent;
+  border-color: $accent;
+  color: $bg-primary;
+}
+
+.page-item.disabled .page-link {
+  background-color: $bg-primary;
+  border-color: $border-color;
+  color: $text-muted;
+  opacity: 0.5;
+}
+.small.text-muted {
+    display: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: $bg-primary;
+}
+
+::-webkit-scrollbar-thumb {
+  background: $border-color;
+  border-radius: 4px;
+
+  &:hover {
+    background: $text-muted;
+  }
+}
